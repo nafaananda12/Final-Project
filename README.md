@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # LMS B2B Automation — Combined API + Web Test Suite
 
 Single repository holding **three** independent test layers for the Dibimbing
@@ -345,3 +346,7 @@ Documented so tests intentionally accommodate them rather than fail.
   negative-error signalling, adding a new module.
 - `docs/Web-Tests.md` — Selenium/BDD suite deep dive: scenario matrix,
   stability notes, adding a new page/feature.
+=======
+# Final-Project
+Final Project
+>>>>>>> e6da44221ea1bca9a5fc90c52e5471e9e0881771
