@@ -1,4 +1,4 @@
-# LMS B2B Automation Testing
+# LMS B2B Automation Testing Final Project
 
 Automation testing project for the LMS B2B application using **Selenium WebDriver**, **Cucumber**, **TestNG**, **Rest Assured**, and **GraphQL**.
 
@@ -12,8 +12,6 @@ This project contains automated testing for both UI and API of the LMS B2B appli
 - Employee Management
 
 ### API Automation
-- REST API Testing
-- GraphQL API Testing
 - Authentication
 - Employee
 - Media Library
@@ -69,101 +67,7 @@ Before running this project, ensure you have installed:
 - Google Chrome
 - Gradle (or use Gradle Wrapper)
 
----
 
-## 🚀 Installation
-
-Clone repository
-
-```bash
-git clone https://github.com/nafaananda12/Final-Project.git
-```
-
-Go to project
-
-```bash
-cd Final-Project
-```
-
-Install dependencies
-
-```bash
-./gradlew build
-```
-
----
-
-## ▶️ Running Test
-
-### Run all tests
-
-```bash
-./gradlew test
-```
-
-### Run TestNG Suite
-
-```bash
-./gradlew test -Dsuite=testng.xml
-```
-
-### Run specific Cucumber Runner
-
-Run the desired runner class from IntelliJ IDEA or TestNG.
-
----
-
-## 📋 Test Coverage
-
-### UI Automation
-
-- Login
-    - Successful Login
-    - Invalid Password
-    - Unregistered Email
-    - Empty Email
-    - Empty Password
-- Media Library
-    - Open Add Media Modal
-    - Upload Media
-    - Validation
-    - Edit Media
-    - Delete Media
-
-### API Automation
-
-#### GraphQL
-
-- Authentication
-- Employee
-- Media Library
-
-#### REST API
-
-- Authentication
-- CRUD API
-- Response Validation
-- Status Code Validation
-
----
-
-## 📊 Test Reports
-
-Reports are generated automatically after execution.
-
-Example locations:
-
-```
-build/reports/tests/test/index.html
-```
-
-or
-
-```
-test-output/index.html
-```
-
----
 
 ## 👤 Author
 
