@@ -18,16 +18,16 @@ Feature: LMS B2B login
     Then the user is redirected away from the login page
     And the dashboard shell is visible
 
-  @positive
+  @positive @smoke
   Scenario: Login page renders required inputs
     Then the login form is visible
 
-  @negative
+  @negative @smoke
   Scenario: Login fails with a wrong password
     When the user submits email "arwendymelyn@dibimbing.id" and password "wrong-password"
     Then the user remains on the login page
 
-  @negative
+  @negative @smoke
   Scenario: Login fails with an unknown email
     When the user submits email "nobody-here@example.com" and password "somePass123"
     Then the user remains on the login page

@@ -11,6 +11,7 @@ import java.util.List;
 public class MediaLibraryTest extends BaseGraphQLTest {
 
     private static String firstMediaId;
+    private static String firstMediaType;
 
     @Test(priority = 1)
     public void listMedias() throws Exception {
@@ -19,14 +20,38 @@ public class MediaLibraryTest extends BaseGraphQLTest {
                 .when().post("")
                 .then().extract().response();
 
-        System.out.println("medias: " + response.asString().substring(0, Math.min(300, response.asString().length())));
+        System.out.println("medias: " + response.asString()
+                .substring(0, Math.min(300, response.asString().length())));
+
         Assert.assertEquals(response.getStatusCode(), 200);
         Assert.assertNull(response.jsonPath().get("errors"));
 
         List<Object> list = response.jsonPath().getList("data.medias");
-        Assert.assertNotNull(list, "medias list should not be null");
+
+        Assert.assertNotNull(
+                list,
+                "medias list should not be null"
+        );
+
         if (!list.isEmpty()) {
-            firstMediaId = response.jsonPath().getString("data.medias[0].id");
+            firstMediaId = response.jsonPath()
+                    .getString("data.medias[0].id");
+
+            firstMediaType = response.jsonPath()
+                    .getString("data.medias[0].type");
+
+            Assert.assertNotNull(
+                    firstMediaId,
+                    "first media id should not be null"
+            );
+
+            Assert.assertNotNull(
+                    firstMediaType,
+                    "first media type should not be null"
+            );
+
+            System.out.println("firstMediaId: " + firstMediaId);
+            System.out.println("firstMediaType: " + firstMediaType);
         }
     }
 
@@ -38,6 +63,7 @@ public class MediaLibraryTest extends BaseGraphQLTest {
                 .then().extract().response();
 
         System.out.println("countMedias: " + response.asString());
+
         Assert.assertEquals(response.getStatusCode(), 200);
         Assert.assertNull(response.jsonPath().get("errors"));
         Assert.assertNotNull(response.jsonPath().get("data.countMedias"));
@@ -51,24 +77,35 @@ public class MediaLibraryTest extends BaseGraphQLTest {
                 .then().extract().response();
 
         System.out.println("availableStorage: " + response.asString());
+
         Assert.assertEquals(response.getStatusCode(), 200);
         Assert.assertNull(response.jsonPath().get("errors"));
-        Assert.assertNotNull(response.jsonPath().get("data.availableStorage.max"));
+        Assert.assertNotNull(
+                response.jsonPath().get("data.availableStorage.max")
+        );
     }
 
     @Test(priority = 4, dependsOnMethods = "listMedias")
     public void mediaById() throws Exception {
         if (firstMediaId == null) {
-            throw new org.testng.SkipException("No media available to fetch by id");
+            throw new org.testng.SkipException(
+                    "No media available to fetch by id"
+            );
         }
+
         Response response = authRequest()
                 .body(MediaBodies.mediaById(firstMediaId).toString())
                 .when().post("")
                 .then().extract().response();
 
-        System.out.println("mediaById: " + response.asString().substring(0, Math.min(300, response.asString().length())));
+        System.out.println("mediaById: " + response.asString()
+                .substring(0, Math.min(300, response.asString().length())));
+
         Assert.assertEquals(response.getStatusCode(), 200);
         Assert.assertNull(response.jsonPath().get("errors"));
-        Assert.assertEquals(response.jsonPath().getString("data.mediaById.id"), firstMediaId);
+        Assert.assertEquals(
+                response.jsonPath().getString("data.mediaById.id"),
+                firstMediaId
+        );
     }
 }

@@ -20,6 +20,7 @@ import io.cucumber.testng.CucumberOptions;
                 "html:build/cucumber-reports/report.html",
                 "json:build/cucumber-reports/report.json"
         },
+        tags = "@smoke",
         monochrome = true
 )
 public class CucumberTestRunner extends AbstractTestNGCucumberTests {

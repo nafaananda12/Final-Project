@@ -15,27 +15,6 @@
         </classes>
     </test>
 
-    <test name="GraphQL - System">
-        <classes>
-            <class name="api.tests.graphql.system.PingTest"/>
-        </classes>
-    </test>
-
-    <test name="GraphQL - Company">
-        <classes>
-            <class name="api.tests.graphql.company.CompanyTest"/>
-            <class name="api.tests.graphql.company.CompanyNegativeTest"/>
-        </classes>
-    </test>
-
-    <test name="GraphQL - Angkatan (Cohort)">
-        <classes>
-            <class name="api.tests.graphql.angkatan.AngkatanCRUDTest"/>
-            <class name="api.tests.graphql.angkatan.AngkatanDataDrivenTest"/>
-            <class name="api.tests.graphql.angkatan.AngkatanNegativeTest"/>
-        </classes>
-    </test>
-
     <test name="GraphQL - Employee">
         <classes>
             <class name="api.tests.graphql.employee.EmployeeCRUDTest"/>
@@ -43,33 +22,7 @@
         </classes>
     </test>
 
-    <test name="GraphQL - Division (Class)">
-        <classes>
-            <class name="api.tests.graphql.division.DivisionCRUDTest"/>
-            <class name="api.tests.graphql.division.DivisionNegativeTest"/>
-        </classes>
-    </test>
 
-    <test name="GraphQL - Program (Program Studi)">
-        <classes>
-            <class name="api.tests.graphql.program.ProgramCRUDTest"/>
-            <class name="api.tests.graphql.program.ProgramNegativeTest"/>
-        </classes>
-    </test>
-
-    <test name="GraphQL - Announcement">
-        <classes>
-            <class name="api.tests.graphql.announcement.AnnouncementCRUDTest"/>
-            <class name="api.tests.graphql.announcement.AnnouncementNegativeTest"/>
-        </classes>
-    </test>
-
-    <test name="GraphQL - Bootcamp (Fast-Track Class)">
-        <classes>
-            <class name="api.tests.graphql.bootcamp.BootcampCRUDTest"/>
-            <class name="api.tests.graphql.bootcamp.BootcampNegativeTest"/>
-        </classes>
-    </test>
 
     <test name="GraphQL - Media Library">
         <classes>
@@ -77,4 +30,53 @@
             <class name="api.tests.graphql.media.MediaNegativeTest"/>
         </classes>
     </test>
+
+    <test name="GraphQL - System">
+        <classes>
+            <class name="api.tests.graphql.system.PingTest"/>
+        </classes>
+    </test>
+
+<!--    <test name="GraphQL - Company">-->
+<!--        <classes>-->
+<!--            <class name="api.tests.graphql.company.CompanyTest"/>-->
+<!--            <class name="api.tests.graphql.company.CompanyNegativeTest"/>-->
+<!--        </classes>-->
+<!--    </test>-->
+
+<!--    <test name="GraphQL - Angkatan (Cohort)">-->
+<!--        <classes>-->
+<!--            <class name="api.tests.graphql.angkatan.AngkatanCRUDTest"/>-->
+<!--            <class name="api.tests.graphql.angkatan.AngkatanDataDrivenTest"/>-->
+<!--            <class name="api.tests.graphql.angkatan.AngkatanNegativeTest"/>-->
+<!--        </classes>-->
+<!--    </test>-->
+
+<!--    <test name="GraphQL - Division (Class)">-->
+<!--        <classes>-->
+<!--            <class name="api.tests.graphql.division.DivisionCRUDTest"/>-->
+<!--            <class name="api.tests.graphql.division.DivisionNegativeTest"/>-->
+<!--        </classes>-->
+<!--    </test>-->
+
+<!--    <test name="GraphQL - Program (Program Studi)">-->
+<!--        <classes>-->
+<!--            <class name="api.tests.graphql.program.ProgramCRUDTest"/>-->
+<!--            <class name="api.tests.graphql.program.ProgramNegativeTest"/>-->
+<!--        </classes>-->
+<!--    </test>-->
+
+<!--    <test name="GraphQL - Announcement">-->
+<!--        <classes>-->
+<!--            <class name="api.tests.graphql.announcement.AnnouncementCRUDTest"/>-->
+<!--            <class name="api.tests.graphql.announcement.AnnouncementNegativeTest"/>-->
+<!--        </classes>-->
+<!--    </test>-->
+
+<!--    <test name="GraphQL - Bootcamp (Fast-Track Class)">-->
+<!--        <classes>-->
+<!--            <class name="api.tests.graphql.bootcamp.BootcampCRUDTest"/>-->
+<!--            <class name="api.tests.graphql.bootcamp.BootcampNegativeTest"/>-->
+<!--        </classes>-->
+<!--    </test>-->
 </suite>

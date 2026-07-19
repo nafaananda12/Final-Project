@@ -26,4 +26,38 @@ public class MediaBodies {
         vars.put("id", id);
         return GraphQLPayload.of("MediaById", q, vars);
     }
+
+    public static JSONObject update(
+            String id,
+            String title,
+            String type
+    ) {
+        String q = "mutation UpdateMedia($id: String!, $title: String!, $type: String!) { " +
+                "updateMedia(id: $id, title: $title, type: $type) { " +
+                "id title extension size type mimeType url status " +
+                "} }";
+
+        JSONObject vars = new JSONObject();
+        vars.put("id", id);
+        vars.put("title", title);
+        vars.put("type", type);
+
+        return GraphQLPayload.of("UpdateMedia", q, vars);
+    }
+
+    public static JSONObject delete(String id) {
+        String q =
+                "mutation DeleteMedia($id: String!) { " +
+                        "deleteMedia(id: $id) " +
+                        "}";
+
+        JSONObject vars = new JSONObject();
+        vars.put("id", id);
+
+        return GraphQLPayload.of(
+                "DeleteMedia",
+                q,
+                vars
+        );
+    }
 }

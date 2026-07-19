@@ -14,7 +14,7 @@ Feature: Employee management
     Then the employee count is visible
     And the first employee row is visible
 
-  @positive
+  @positive @smoke
   Scenario: Add-employee modal renders all required inputs
     When the user opens the add-employee modal
     Then all required employee-form fields are visible
@@ -30,7 +30,7 @@ Feature: Employee management
     And the user submits the add-employee form with the admin email
     Then the add-employee modal is still open
 
-  @negative
+  @negative @smoke
   Scenario: Submitting the add-employee form with blank required fields is rejected
     When the user opens the add-employee modal
     And the user clicks submit without filling required fields
